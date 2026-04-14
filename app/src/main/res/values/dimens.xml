@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text Sizes -->
+    <dimen name="text_xxlarge">48sp</dimen>
+    <dimen name="text_xlarge">32sp</dimen>
+    <dimen name="text_large">22sp</dimen>
+    <dimen name="text_medium">18sp</dimen>
+    <dimen name="text_normal">16sp</dimen>
+    <dimen name="text_small">14sp</dimen>
+    <dimen name="text_xsmall">12sp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+
+    <!-- Card Corner Radius -->
+    <dimen name="card_corner_radius">28dp</dimen>
+
+    <!-- Progress Indicator -->
+    <dimen name="progress_indicator_size">180dp</dimen>
+    <dimen name="progress_track_thickness">14dp</dimen>
+</resources>

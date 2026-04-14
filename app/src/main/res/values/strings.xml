@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Battery Alarm System</string>
+    <string name="low_battery_alert">Low Battery Alert!</string>
+    <string name="full_battery_alert">Full Battery Alert!</string>
+    <string name="service_running">Battery monitoring active</string>
+    <string name="service_stopped">Battery monitoring stopped</string>
+    <string name="notification_channel_name">Battery Alarms</string>
+    <string name="notification_channel_description">Notifications for battery level alerts</string>
+
+    <!-- History Range Spinner Options -->
+    <string-array name="history_ranges">
+        <item>Last 7 Days</item>
+        <item>Last 30 Days</item>
+        <item>Last 90 Days</item>
+        <item>All Time</item>
+    </string-array>
+
+    <!-- Battery Health Status Messages -->
+    <string name="health_excellent">Excellent</string>
+    <string name="health_good">Good</string>
+    <string name="health_fair">Fair</string>
+    <string name="health_poor">Poor</string>
+    <string name="health_critical">Critical - Consider Replacement</string>
+
+    <!-- Charging Types -->
+    <string name="charging_usb">USB (Slow)</string>
+    <string name="charging_ac">AC (Fast)</string>
+    <string name="charging_wireless">Wireless</string>
+    <string name="charging_unknown">Unknown</string>
+
+    <!-- Charging Speeds -->
+    <string name="speed_slow">Slow Charging</string>
+    <string name="speed_fast">Fast Charging</string>
+    <string name="speed_wireless">Wireless Charging</string>
+    <string name="speed_not_charging">Not Charging</string>
+
+    <!-- Calibration Messages -->
+    <string name="calibration_hint">💡 Tip: Calibrate your battery monthly for accurate readings</string>
+    <string name="calibration_overdue">⚠️ Battery calibration recommended (3+ months since last calibration)</string>
+    <string name="calibration_completed">Calibration recorded! Battery health reset.</string>
+
+    <!-- Calibration Dialog -->
+    <string name="calibration_title">Battery Calibration</string>
+    <string name="calibration_message">To calibrate your battery:\n\n1. Use your device until it shuts down (0%%)\n2. Charge to 100%% without interruption\n3. Keep charging for 2 more hours\n4. Restart your device\n\nThis will reset battery stats for accurate readings.</string>
+    <string name="calibration_positive">I\'ve Completed</string>
+    <string name="calibration_negative">Remind Later</string>
+    <string name="calibration_neutral">Learn More</string>
+    <string name="calibration_learn_more">Calibration helps maintain battery accuracy</string>
+
+    <!-- Toast Messages -->
+    <string name="no_history_data">No history data yet. Check back later.</string>
+    <string name="test_sms_sent">Test SMS sent to %s</string>
+    <string name="test_sms_failed">Failed to send SMS: %s</string>
+    <string name="sms_permission_required">SMS permission required</string>
+    <string name="phone_number_saved">Phone number saved: %s</string>
+    <string name="enable_sms_alert">Enable SMS alert to send automatic messages</string>
+    <string name="valid_phone_required">Please enter a valid phone number (minimum 10 digits)</string>
+    <string name="silent_mode_on">Silent mode ON: Alarm will not ring at night (10 PM - 6 AM)\nSMS will be sent for each 1%% drop from low threshold</string>
+    <string name="silent_mode_off">Silent mode OFF: Alarm will ring anytime</string>
+    <string name="sms_alerts_enabled">SMS alerts enabled</string>
+    <string name="sms_alerts_disabled">SMS alerts disabled</string>
+    <string name="alarm_service_started">🔔 Alarm Service Started</string>
+    <string name="alarm_service_stopped">🔕 Alarm Service Stopped</string>
+    <string name="notification_permission_granted">✅ Notification permission granted</string>
+    <string name="sms_permission_granted">✅ SMS permission granted</string>
+    <string name="sms_permission_denied">⚠️ SMS permission denied. SMS alerts won\'t work.</string>
+
+    <!-- Battery Status -->
+    <string name="status_usb_charging">USB Charging ⚡</string>
+    <string name="status_ac_charging">AC Charging ⚡🔌</string>
+    <string name="status_charging">Charging ⚡</string>
+    <string name="status_discharging">Discharging 🔋</string>
+    <string name="status_full">Full Charge ✅</string>
+    <string name="status_unknown">Unknown</string>
+
+    <!-- Silent Mode Info -->
+    <string name="silent_mode_info">When silent mode is ON:\n• Alarm rings only during day (6:00 AM - 9:59 PM)\n• SMS will be sent for each 1%% drop from low threshold down to 10%% (while unplugged)</string>
+
+    <!-- Service Status -->
+    <string name="service_monitoring_charging">Monitoring while charging...</string>
+    <string name="service_monitoring">Monitoring battery level...</string>
+    <string name="service_silent_active"> (Silent Mode Active)</string>
+
+    <!-- SMS Messages -->
+    <string name="sms_low_battery_alert">⚠️ LOW BATTERY ALERT ⚠️\n\nBattery level is at %d%%.\nPlease charge your device immediately!\n\nSent from Battery Alarm App</string>
+    <string name="sms_test_message">Test SMS from Battery Alarm App. Your low battery alerts are working!</string>
+</resources>
